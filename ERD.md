@@ -1,1 +1,1 @@
-![ERD_콘서트예약_서비스](https://github.com/user-attachments/assets/1f92e5bf-9ac6-4b5f-9c0d-76075e855faa)
+![ERD_콘서트예약_서비스](https://github.com/user-attachments/assets/d23117d6-248a-4468-8f5c-6adc754058e7)
